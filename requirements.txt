@@ -1,0 +1,11 @@
+streamlit
+PyMuPDF
+python-docx
+spacy
+sentence-transformers
+scikit-learn
+pandas
+plotly
+google-genai
+reportlab
+python-dotenv
